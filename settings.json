@@ -37,7 +37,7 @@
     "{\"source\":\"npm:pi-compact-tools\",\"scope\":\"user\"}": "0.18.0"
   },
   "hideThinkingBlock": true,
-  "lastChangelogVersion": "1.6.1",
+  "lastChangelogVersion": "1.7.0",
   "packages": [
     {
       "source": "npm:@router-for-me/pi-cliproxyapi-provider",

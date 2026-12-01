@@ -10,10 +10,10 @@ judgment and prose: opus @xhigh
 strongest judgment: fable @high
 arena runners: fable @high, opus @xhigh, cliproxyapi/gemini-4-neon @high
 arena cross-judge pool: opus @xhigh, fable @high, cliproxyapi/gemini-4-neon @high
-swarm workers: opus @high
+swarm workers: opus @xhigh
 interrogate reviewers: opus @xhigh, fable @high, cliproxyapi/gemini-4-neon @high
 thermos reviewers: opus @xhigh
-no-comments reviewer: opus @high
+no-comments reviewer: opus @xhigh
 
 pi models: opus=cliproxyapi/claude-opus-5-5, fable=cliproxyapi/claude-fable-5-2
 default effort: session
