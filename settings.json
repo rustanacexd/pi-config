@@ -63,8 +63,7 @@
     },
     {
       "skills": [
-        "gcloud",
-        "finding-google-skills"
+        "gcloud"
       ],
       "source": "git:github.com/google/skills"
     },
