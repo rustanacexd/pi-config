@@ -48,16 +48,6 @@
     "npm:pi-web-access",
     "git:github.com/michael-denyer/pstack-claude",
     {
-      "skills": [
-        "big-pics-little-words",
-        "ladder",
-        "status",
-        "regret-minimization",
-        "storyboard"
-      ],
-      "source": "git:github.com/backnotprop/bro"
-    },
-    {
       "skills": [],
       "source": "git:github.com/humanlayer/skills"
     },
@@ -90,6 +80,17 @@
     "!~/.agents/skills/**",
     "+~/.agents/skills/rex/SKILL.md",
     "+~/.agents/skills/cua-driver/SKILL.md",
+    "+~/.agents/skills/big-pics-little-words/SKILL.md",
+    "+~/.agents/skills/clean-room/SKILL.md",
+    "+~/.agents/skills/converge/SKILL.md",
+    "+~/.agents/skills/facts/SKILL.md",
+    "+~/.agents/skills/ladder/SKILL.md",
+    "+~/.agents/skills/one-pager/SKILL.md",
+    "+~/.agents/skills/readback/SKILL.md",
+    "+~/.agents/skills/recap/SKILL.md",
+    "+~/.agents/skills/regret-minimization/SKILL.md",
+    "+~/.agents/skills/status/SKILL.md",
+    "+~/.agents/skills/storyboard/SKILL.md",
     "git/github.com/humanlayer/skills/plugins/show-me/skills/show-me"
   ],
   "extensions": [
