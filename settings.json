@@ -3,27 +3,19 @@
   "compaction": {
     "keepRecentTokens": 45000,
     "modelOverrides": {
-      "cliproxyapi/claude-opus-5-5": {
-        "reserveTokens": 620000
-      },
-      "cliproxyapi/claude-fable-5-2": {
-        "reserveTokens": 620000
-      },
-      "cliproxyapi/gemini-4-neon": {
+      "google-vertex/gemini-4-neon": {
         "reserveTokens": 628576
       }
     }
   },
-  "defaultModel": "claude-opus-5-5",
-  "defaultProvider": "cliproxyapi",
-  "defaultThinkingLevel": "high",
+  "defaultModel": "gemini-4-neon",
+  "defaultProvider": "google-vertex",
+  "defaultThinkingLevel": "medium",
   "defaultTools": [
     "+tool_search"
   ],
   "enabledModels": [
-    "cliproxyapi/gemini-4-neon",
-    "cliproxyapi/claude-fable-5-2",
-    "cliproxyapi/claude-opus-5-5"
+    "google-vertex/gemini-4-neon"
   ],
   "extensionChangelogVersions": {
     "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
@@ -39,14 +31,7 @@
   "hideThinkingBlock": true,
   "lastChangelogVersion": "1.7.0",
   "packages": [
-    {
-      "source": "npm:@router-for-me/pi-cliproxyapi-provider",
-      "extensions": [
-        "-extensions/tps.ts"
-      ]
-    },
     "npm:pi-web-access",
-    "git:github.com/michael-denyer/pstack-claude",
     {
       "skills": [],
       "source": "git:github.com/humanlayer/skills"
@@ -78,7 +63,6 @@
   ],
   "skills": [
     "!~/.agents/skills/**",
-    "+~/.agents/skills/rex/SKILL.md",
     "+~/.agents/skills/cua-driver/SKILL.md",
     "+~/.agents/skills/big-pics-little-words/SKILL.md",
     "+~/.agents/skills/clean-room/SKILL.md",

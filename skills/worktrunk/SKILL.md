@@ -49,6 +49,7 @@ Always pass `--no-cd` and `--format=json` on switch/list/remove commands so outp
    ```bash
    wt remove <branch> --foreground --format=json
    ```
+   - Remove any kept `pstack` subagent worktree (`worktree-agent-<id>`) via `wt remove -D worktree-agent-<id> --foreground --format=json` (never raw `git worktree remove`) so `[pre-remove]` teardown runs.
    - Also terminate stray detached processes whose cwd is under the worktree: add `--reap`
    - Keep the branch while removing the worktree: add `--no-delete-branch`
    - Prune merged worktrees:
